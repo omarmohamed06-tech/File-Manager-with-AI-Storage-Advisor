@@ -1,0 +1,33 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/copy_dark.png</file>
+        <file>assets/copy_white.png</file>
+        <file>assets/delete_dark.png</file>
+        <file>assets/delete_white.png</file>
+        <file>assets/desktop_dark.png</file>
+        <file>assets/download_dark.png</file>
+        <file>assets/ecu.png</file>
+        <file>assets/edit_dark.png</file>
+        <file>assets/edit_white.png</file>
+        <file>assets/file_dark.png</file>
+        <file>assets/file_white.png</file>
+        <file>assets/folder_dark.png</file>
+        <file>assets/folder_red.png</file>
+        <file>assets/folder_white.png</file>
+        <file>assets/header_wave.png</file>
+        <file>assets/home_dark.png</file>
+        <file>assets/home_red.png</file>
+        <file>assets/open_dark.png</file>
+        <file>assets/open_white.png</file>
+        <file>assets/properties_dark.png</file>
+        <file>assets/refresh_dark.png</file>
+        <file>assets/search_dark.png</file>
+        <file>assets/title_folder.png</file>
+        <file>assets/storage_white.png</file>
+        <file>assets/storage_red.png</file>
+        <file>assets/checkbox_unchecked.png</file>
+        <file>assets/checkbox_checked.png</file>
+        <file>assets/checkbox_unchecked_disabled.png</file>
+        <file>assets/checkbox_checked_disabled.png</file>
+    </qresource>
+</RCC>
